@@ -4,6 +4,9 @@ Live site: https://unclebill-spec.github.io/kentucky-explorer/. Times are US Eas
 Entries before Oct 1, 2026 ~6 PM were reconstructed from the git history (which used generic "Publish <date>" messages) and from the
 dated backups and publish logs on the work box. Newer entries are added by `publish.sh -m "message"`.
 
+## 2026-12-07
+- 10:04 ET: Browser pass (Zillow): -2 off market (Vicco 4663 Perkins Madden Rd, Ashland 2135 Moore St); 8 status updates (contingent/pending); 38 listings re-confirmed
+
 ## 2026-11-16
 - 11:07 ET: State switcher: add Nebraska, South Dakota, North Dakota
 - 10:08 ET: Fix: restore listings (previous publish ran with an emptied listings.json); removed sold 184 Osborne Rd and off-market 1085 Spring Br
