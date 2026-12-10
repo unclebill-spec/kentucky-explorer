@@ -4,6 +4,9 @@ Live site: https://unclebill-spec.github.io/kentucky-explorer/. Times are US Eas
 Entries before Oct 1, 2026 ~6 PM were reconstructed from the git history (which used generic "Publish <date>" messages) and from the
 dated backups and publish logs on the work box. Newer entries are added by `publish.sh -m "message"`.
 
+## 2026-12-10
+- 10:05 ET: Browser pass Dec 10: 3 listings off market/sold/rental removed, 6 now pending/contingent (Zillow)
+
 ## 2026-12-08
 - 14:00 ET: Weekly sweep 2026-12-08: +4 new near-hospital (441 Russell St Danville, 616 E Main St Danville, 545 Folkstone Dr Lexington, 1622 Farmer Ave Murray; photo-reviewed, drive <=10 min); perm RN jobs not refreshed (collector timed out, previous 1728 kept); W Arch St Madisonville still Pending
 
