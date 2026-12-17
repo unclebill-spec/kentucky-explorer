@@ -4,6 +4,9 @@ Live site: https://unclebill-spec.github.io/kentucky-explorer/. Times are US Eas
 Entries before Oct 1, 2026 ~6 PM were reconstructed from the git history (which used generic "Publish <date>" messages) and from the
 dated backups and publish logs on the work box. Newer entries are added by `publish.sh -m "message"`.
 
+## 2026-12-17
+- 10:17 ET: Browser pass Dec 17: KY Zillow batch, 1 off market removed (Danville 703 East Dr), 1 price drop (Elizabethtown 107 Teaberry Ct to 299,999), 2 contingent
+
 ## 2026-12-14
 - 10:09 ET: Browser pass Dec 14: -3 sold/off-market, 1 price drop
 
