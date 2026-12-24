@@ -4,6 +4,9 @@ Live site: https://unclebill-spec.github.io/kentucky-explorer/. Times are US Eas
 Entries before Oct 1, 2026 ~6 PM were reconstructed from the git history (which used generic "Publish <date>" messages) and from the
 dated backups and publish logs on the work box. Newer entries are added by `publish.sh -m "message"`.
 
+## 2026-12-24
+- 10:06 ET: Browser pass 2026-12-24: removed 3200 Bement St, Paducah (off market) and 427 Morningside Dr, Elizabethtown (now rental); 134 Sears Cemetery Rd, Somerset now contingent; 201 Sycamore St, Elizabethtown now pending; W Arch St kept Pending
+
 ## 2026-12-21
 - 10:11 ET: Browser pass Dec 21: KY removed 6 sold/off-market Zillow listings; 226 S Scott St contingent; 155 Woodlawn Ct back to for sale
 - 10:09 ET: Browser pass Dec 21: KY Zillow batch
